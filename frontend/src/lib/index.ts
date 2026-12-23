@@ -1,6 +1,1 @@
-export {
-  API_URL,
-  getCurrentUser,
-  getFeedback,
-  getFeedbackDetail,
-} from "./api";
+export { getCurrentUser, getFeedback, getFeedbackDetail } from "./api";

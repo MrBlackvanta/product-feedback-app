@@ -23,6 +23,12 @@ incremental cache, so `wrangler.jsonc` binds the R2 bucket plus two Durable Obje
 invalidation. Leave either unbound and OpenNext substitutes a no-op, which discards every
 revalidation without an error anywhere.
 
+Every call to the API carries a deadline, because a sleeping or broken service accepts the
+connection and then says nothing, and a render waiting on it shows the visitor a blank tab. A read
+gives up after 10 seconds and shows the retry screen. A write gets 30, longer than the service
+takes to wake, so a comment that is only waiting on a cold start is not reported as lost and then
+posted twice.
+
 ## Configuration
 
 `NEXT_PUBLIC_API_URL` is the origin of the feedback API, with no trailing slash. Unset, it falls

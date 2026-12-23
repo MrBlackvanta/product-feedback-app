@@ -3,16 +3,18 @@
 import { isCategory, isStatus, type Category, type Status } from "@/data";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { API_URL } from "./api";
+import { callApi } from "./api";
 
 const ALREADY_GONE = 404;
+
+const WRITE_TIMEOUT = 30_000;
 
 function refreshEveryView() {
   revalidatePath("/", "layout");
 }
 
 async function send(method: string, path: string, body?: unknown) {
-  const response = await fetch(`${API_URL}${path}`, {
+  const response = await callApi(path, WRITE_TIMEOUT, {
     method,
     headers:
       body === undefined ? undefined : { "content-type": "application/json" },
@@ -27,7 +29,7 @@ async function send(method: string, path: string, body?: unknown) {
 }
 
 async function sendDelete(path: string) {
-  const response = await fetch(`${API_URL}${path}`, { method: "DELETE" });
+  const response = await callApi(path, WRITE_TIMEOUT, { method: "DELETE" });
 
   if (!response.ok && response.status !== ALREADY_GONE) {
     throw new Error(`DELETE ${path} responded ${response.status}`);

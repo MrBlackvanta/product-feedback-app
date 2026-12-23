@@ -1,22 +1,26 @@
 "use client";
 
-export default function BoardError({ reset }: { reset: () => void }) {
+type BoardErrorProps = {
+  unstable_retry: () => void;
+};
+
+export default function BoardError({ unstable_retry: retry }: BoardErrorProps) {
   return (
     <main className="v-retry">
       <div className="v-empty">
-        <h1 className="text-h3 md:text-h1 font-bold">
+        <h1 className="text-h3 font-bold md:text-h1">
           We couldn&rsquo;t load the board.
         </h1>
 
-        <p className="text-body-3 text-ink-muted md:text-body-1 mt-3.5 max-w-102.5 md:mt-4">
+        <p className="mt-3.5 max-w-102.5 text-body-3 text-ink-muted md:mt-4 md:text-body-1">
           The feedback service didn&rsquo;t answer. It may be waking up, so give
           it a moment and try again.
         </p>
 
         <button
           type="button"
-          onClick={reset}
-          className="v-btn-accent mt-6 md:mt-12"
+          onClick={retry}
+          className="mt-6 v-btn-accent md:mt-12"
         >
           Try Again
         </button>
