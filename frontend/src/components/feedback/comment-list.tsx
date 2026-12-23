@@ -13,7 +13,7 @@ export default function CommentList() {
       </h2>
 
       {comments.length === 0 ? (
-        <p className="text-body-3 text-ink-muted md:text-body-2 mt-6 md:mt-7">
+        <p className="mt-6 text-body-3 text-ink-muted md:mt-7 md:text-body-2">
           No comments yet. Be the first to say what you think.
         </p>
       ) : (

@@ -77,8 +77,8 @@ export default function BoardShell({ sidebar, children }: BoardShellProps) {
     <div className="v-board">
       <header className="v-board-header">
         <div>
-          <h1 className="text-wordmark md:text-h2 font-bold">{SITE_NAME}</h1>
-          <p className="text-body-3 md:text-wordmark font-medium">
+          <h1 className="text-wordmark font-bold md:text-h2">{SITE_NAME}</h1>
+          <p className="text-body-3 font-medium md:text-wordmark">
             Feedback Board
           </p>
         </div>

@@ -47,9 +47,7 @@ export function setUpvoted(id: number, upvoted: boolean) {
 
   try {
     localStorage.setItem(KEY, JSON.stringify([...current]));
-  } catch {
-    // A private window with storage blocked still gets the optimistic count.
-  }
+  } catch {}
 
   announce();
 }

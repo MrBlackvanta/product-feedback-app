@@ -16,7 +16,7 @@ export default function CommentCount({
 }) {
   return (
     <p
-      className={`tracking-heading flex items-center font-bold ${SCALE[from]} ${
+      className={`flex items-center font-bold tracking-heading ${SCALE[from]} ${
         count === 0 ? "text-ink-muted" : "text-ink"
       } ${className}`}
     >

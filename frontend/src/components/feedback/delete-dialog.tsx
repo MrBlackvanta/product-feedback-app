@@ -51,13 +51,13 @@ export default function DeleteDialog({
       className="v-dialog"
     >
       <div className="v-dialog-panel">
-        <h2 id={`${id}-heading`} className="text-h3 md:text-h2 font-bold">
+        <h2 id={`${id}-heading`} className="text-h3 font-bold md:text-h2">
           {heading}
         </h2>
 
         <p
           id={`${id}-detail`}
-          className="text-body-2 md:text-body-1 text-ink-muted mt-4"
+          className="mt-4 text-body-2 text-ink-muted md:text-body-1"
         >
           {detail}
         </p>

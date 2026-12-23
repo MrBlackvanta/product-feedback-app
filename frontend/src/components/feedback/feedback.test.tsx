@@ -1,7 +1,7 @@
 import type { Comment, User } from "@/data";
 import { act, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
 import AddComment from "./add-comment";
 import CommentList from "./comment-list";
 import Conversation from "./conversation";

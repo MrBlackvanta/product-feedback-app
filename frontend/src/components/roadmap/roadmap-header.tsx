@@ -10,7 +10,7 @@ export default function RoadmapHeader() {
           Go Back
         </Link>
 
-        <h1 className="text-h3 md:text-h1 mt-0.75 font-bold md:mt-1">
+        <h1 className="mt-0.75 text-h3 font-bold md:mt-1 md:text-h1">
           Roadmap
         </h1>
       </div>

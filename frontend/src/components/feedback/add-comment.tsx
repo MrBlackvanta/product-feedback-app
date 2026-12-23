@@ -48,7 +48,7 @@ export default function AddComment() {
           placeholder="Type your comment here"
           aria-invalid={error ? "true" : undefined}
           aria-describedby={error ? "comment-error" : "comment-left"}
-          className="v-field mt-6 h-20"
+          className="mt-6 v-field h-20"
         />
 
         {error && (

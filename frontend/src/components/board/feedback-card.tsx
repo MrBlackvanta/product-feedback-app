@@ -27,7 +27,7 @@ export default function FeedbackCard({
       />
 
       <div className="v-feedback-card-body">
-        <Heading className="text-body-3 md:text-h3 tracking-heading font-bold">
+        <Heading className="text-body-3 font-bold tracking-heading md:text-h3">
           {linked ? (
             <Link href={`/feedback/${id}`} className="v-card-link">
               {title}
@@ -37,7 +37,7 @@ export default function FeedbackCard({
           )}
         </Heading>
 
-        <p className="text-body-3 text-ink-muted md:text-body-1 mt-2.25 md:mt-1">
+        <p className="mt-2.25 text-body-3 text-ink-muted md:mt-1 md:text-body-1">
           {description}
         </p>
 

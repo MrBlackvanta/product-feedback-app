@@ -18,7 +18,7 @@ export default function RoadmapCard({ item }: { item: RoadmapItem }) {
         className={`absolute inset-x-0 top-0 h-1.5 ${STATUS_BG[status]}`}
       />
 
-      <p className="text-body-3 text-ink-muted lg:text-body-1 flex items-center gap-4 md:gap-6">
+      <p className="flex items-center gap-4 text-body-3 text-ink-muted md:gap-6 lg:text-body-1">
         <span
           aria-hidden="true"
           className={`size-2 shrink-0 rounded-full ${STATUS_BG[status]}`}
@@ -26,13 +26,13 @@ export default function RoadmapCard({ item }: { item: RoadmapItem }) {
         {STATUS_LABEL[status]}
       </p>
 
-      <h3 className="text-body-3 lg:text-h3 tracking-heading mt-4 font-bold md:mt-3.5 lg:mt-2">
+      <h3 className="mt-4 text-body-3 font-bold tracking-heading md:mt-3.5 lg:mt-2 lg:text-h3">
         <Link href={`/feedback/${id}`} className="v-card-link">
           {title}
         </Link>
       </h3>
 
-      <p className="text-body-3 text-ink-muted lg:text-body-1 mt-2.25 lg:mt-1">
+      <p className="mt-2.25 text-body-3 text-ink-muted lg:mt-1 lg:text-body-1">
         {description}
       </p>
 

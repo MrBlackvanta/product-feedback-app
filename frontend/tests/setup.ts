@@ -1,6 +1,6 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
-import { afterEach, beforeEach } from "vitest";
+import { afterEach, beforeEach } from "vite-plus/test";
 import { installMatchMedia, resetMedia } from "./support/media";
 
 Element.prototype.scrollIntoView ??= () => {};

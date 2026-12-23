@@ -36,7 +36,11 @@ export default function useFeedbackForm(
     try {
       await save(headline, body);
     } catch {
-      return { errors: {}, trouble: UNREACHABLE, attempt: previous.attempt + 1 };
+      return {
+        errors: {},
+        trouble: UNREACHABLE,
+        attempt: previous.attempt + 1,
+      };
     }
 
     return INITIAL;

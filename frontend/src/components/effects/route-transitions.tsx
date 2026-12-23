@@ -98,7 +98,7 @@ export default function RouteTransitions() {
       });
 
       transition.ready.catch(() => {});
-      transition.finished.finally(clearNames);
+      void transition.finished.finally(clearNames);
     }
 
     document.addEventListener("click", handleClick, true);

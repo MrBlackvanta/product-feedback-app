@@ -64,7 +64,7 @@ export default function CommentThread({
       <UserAvatar user={author} className="v-comment-avatar" />
 
       <div className="v-comment-name">
-        <p className="text-body-3 md:text-h4 tracking-heading font-bold">
+        <p className="text-body-3 font-bold tracking-heading md:text-h4">
           {author.name}
         </p>
         <p className="text-body-3 text-ink-muted md:text-h4">
@@ -159,7 +159,7 @@ export default function CommentThread({
         <p className="v-comment-body">
           {replyingTo && (
             <>
-              <span className="text-accent font-bold">{`@${replyingTo}`}</span>{" "}
+              <span className="font-bold text-accent">{`@${replyingTo}`}</span>{" "}
             </>
           )}
           {content}

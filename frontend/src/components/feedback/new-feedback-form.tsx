@@ -38,7 +38,7 @@ export default function NewFeedbackForm() {
     <form ref={form} action={submit} noValidate className="v-form-card">
       <NewFeedbackIcon className="v-form-badge" />
 
-      <h1 className="text-h3 md:text-h1 font-bold">Create New Feedback</h1>
+      <h1 className="text-h3 font-bold md:text-h1">Create New Feedback</h1>
 
       <div className="mt-6 space-y-6 md:mt-10">
         <TextField

@@ -1,5 +1,5 @@
-import { STATUS_BLURB, STATUS_LABEL, type RoadmapItem } from "@/data";
 import type { RoadmapStatus } from "@/data";
+import { STATUS_BLURB, STATUS_LABEL, type RoadmapItem } from "@/data";
 import RoadmapCard from "./roadmap-card";
 
 type RoadmapColumnProps = {
@@ -20,12 +20,12 @@ export default function RoadmapColumn({
     >
       <h2
         id={`roadmap-${status}`}
-        className="text-h3 md:text-h4 lg:text-h3 tracking-heading font-bold"
+        className="text-h3 font-bold tracking-heading md:text-h4 lg:text-h3"
       >
         {STATUS_LABEL[status]} ({items.length})
       </h2>
 
-      <p className="text-body-3 text-ink-muted md:text-h4 lg:text-body-1 mt-1">
+      <p className="mt-1 text-body-3 text-ink-muted md:text-h4 lg:text-body-1">
         {STATUS_BLURB[status]}
       </p>
 

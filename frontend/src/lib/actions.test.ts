@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
 import { deleteFeedback, removeEntry } from "./actions";
 
 vi.mock("next/navigation", () => ({ redirect: vi.fn() }));

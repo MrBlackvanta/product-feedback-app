@@ -147,7 +147,7 @@ export default function SelectField<T extends string>({
           role="listbox"
           aria-labelledby={labelId}
           inert={!open}
-          className={`v-menu v-menu-list w-full ${open ? "v-menu-open" : ""}`}
+          className={`v-menu w-full v-menu-list ${open ? "v-menu-open" : ""}`}
         >
           {options.map((choice, index) => (
             <li

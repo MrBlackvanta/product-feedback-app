@@ -15,7 +15,7 @@ export default function RoadmapSummary({ feedback }: { feedback: Feedback[] }) {
 
         <Link
           href="/roadmap"
-          className="v-focus-ring text-body-3 text-action hover:text-action-hover font-semibold underline"
+          className="text-body-3 font-semibold text-action underline v-focus-ring hover:text-action-hover"
         >
           View<span className="sr-only"> the roadmap</span>
         </Link>
@@ -23,13 +23,13 @@ export default function RoadmapSummary({ feedback }: { feedback: Feedback[] }) {
 
       <ul className="mt-6 space-y-2">
         {ROADMAP_STATUSES.map((status) => (
-          <li key={status} className="text-body-1 flex items-center">
+          <li key={status} className="flex items-center text-body-1">
             <span
               aria-hidden="true"
               className={`size-2 shrink-0 rounded-full ${STATUS_BG[status]}`}
             />
-            <span className="text-ink-muted ml-4">{STATUS_LABEL[status]}</span>
-            <span className="text-ink-muted ml-auto font-bold">
+            <span className="ml-4 text-ink-muted">{STATUS_LABEL[status]}</span>
+            <span className="ml-auto font-bold text-ink-muted">
               {feedback.filter((item) => item.status === status).length}
             </span>
           </li>

@@ -56,7 +56,7 @@ export default function EditFeedbackForm({ feedback }: EditFeedbackFormProps) {
       <form ref={form} action={submit} noValidate className="v-form-card">
         <EditFeedbackIcon className="v-form-badge" />
 
-        <h1 className="text-h3 md:text-h1 font-bold">
+        <h1 className="text-h3 font-bold md:text-h1">
           Editing ‘{feedback.title}’
         </h1>
 

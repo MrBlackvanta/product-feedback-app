@@ -1,7 +1,7 @@
 import { createFeedback } from "@/lib/actions";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
 import NewFeedbackForm from "./new-feedback-form";
 
 vi.mock("@/lib/actions", () => ({ createFeedback: vi.fn() }));

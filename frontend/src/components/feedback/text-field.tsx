@@ -51,10 +51,10 @@ export default function TextField({
         <textarea
           {...control}
           onKeyDown={submitOnCtrlEnter}
-          className="v-field mt-4 h-30 md:h-24"
+          className="mt-4 v-field h-30 md:h-24"
         />
       ) : (
-        <input {...control} className="v-input mt-4" />
+        <input {...control} className="mt-4 v-input" />
       )}
 
       {error && (
